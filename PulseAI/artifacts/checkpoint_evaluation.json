@@ -1,0 +1,81 @@
+{
+  "dataset": "PhysioNet/CinC Challenge 2017 v1.0.0 public training archive / REFERENCE.csv",
+  "reference_labels": "Archive REFERENCE.csv (v2)",
+  "n": 1279,
+  "label_order": [
+    "N",
+    "A",
+    "O",
+    "~"
+  ],
+  "preprocessing": {
+    "rate": 300,
+    "low_hz": 0.5,
+    "high_hz": 40,
+    "min_seconds": 8,
+    "max_seconds": 60,
+    "clip": 8,
+    "version": 1
+  },
+  "reference_counts": {
+    "A": 111,
+    "N": 757,
+    "O": 368,
+    "~": 43
+  },
+  "checkpoint_sha256": "ad6ad2b75b5d925d4a301ee68fb856062096a445ce4f523ad47a8e1babb2541e",
+  "matches_saved_holdout": true,
+  "macro_f1": 0.706616180995288,
+  "per_class": {
+    "N": {
+      "precision": 0.8618988902589396,
+      "recall": 0.9233817701453104,
+      "f1-score": 0.8915816326530612,
+      "support": 757.0
+    },
+    "A": {
+      "precision": 0.7333333333333333,
+      "recall": 0.6936936936936937,
+      "f1-score": 0.7129629629629629,
+      "support": 111.0
+    },
+    "O": {
+      "precision": 0.821969696969697,
+      "recall": 0.5896739130434783,
+      "f1-score": 0.6867088607594937,
+      "support": 368.0
+    },
+    "~": {
+      "precision": 0.3838383838383838,
+      "recall": 0.8837209302325582,
+      "f1-score": 0.5352112676056338,
+      "support": 43.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      699,
+      5,
+      25,
+      28
+    ],
+    [
+      8,
+      77,
+      22,
+      4
+    ],
+    [
+      101,
+      21,
+      217,
+      29
+    ],
+    [
+      3,
+      2,
+      0,
+      38
+    ]
+  ]
+}

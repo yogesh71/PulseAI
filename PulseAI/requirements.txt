@@ -1,0 +1,17 @@
+numpy==1.26.4
+pandas==2.3.3
+scipy==1.13.1
+scikit-learn==1.6.1
+wfdb==4.1.2
+# CPU-only builds for Streamlit Community Cloud's Linux x86-64 environment.
+torch @ https://download-r2.pytorch.org/whl/cpu/torch-2.8.0%2Bcpu-cp311-cp311-manylinux_2_28_x86_64.whl ; sys_platform == "linux" and platform_machine == "x86_64" and python_version == "3.11"
+torch @ https://download-r2.pytorch.org/whl/cpu/torch-2.8.0%2Bcpu-cp312-cp312-manylinux_2_28_x86_64.whl ; sys_platform == "linux" and platform_machine == "x86_64" and python_version == "3.12"
+torch==2.8.0 ; sys_platform != "linux" or platform_machine != "x86_64" or (python_version != "3.11" and python_version != "3.12")
+streamlit==1.50.0
+plotly==6.3.1
+pytest==8.4.2
+reportlab==4.4.4
+pdfplumber==0.11.8
+matplotlib==3.9.4
+# Pin a PyArrow release compatible with NumPy 1.26.
+pyarrow==21.0.0
